@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "accessible-tabs/tabs",
+  "version": "0.3.2",
+  "title": "Novelience Accessible Tabs",
+  "category": "design",
+  "icon": "index-card",
+  "description": "Groups headings and content in keyboard-accessible tabs.",
+  "textdomain": "novelience-accessible-tabs",
+  "attributes": {
+    "tabs": {
+      "type": "array",
+      "default": [{"title": "First tab", "content": "Content"}]
+    }
+  },
+  "editorScript": "file:./index.js",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

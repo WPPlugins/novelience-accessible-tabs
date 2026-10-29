@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "Novelience Accessible Tabs",
+  "slug": "novelience-accessible-tabs",
+  "version": "0.3.2",
+  "main_file": "novelience-accessible-tabs.php",
+  "requires": {
+    "wordpress": "6.3",
+    "php": "8.2"
+  },
+  "publisher": "Novelience"
+}
