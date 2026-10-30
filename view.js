@@ -1,7 +1,7 @@
 /**
  * Accessible Tabs keyboard interaction.
  *
- * @author Khalid Sookia <khalid.sookia@iknsa.com>
+ * @author Novelience
  */
 function accessibleTabsInit() {
   document.querySelectorAll('[data-accessible-tabs]').forEach(function (root) {

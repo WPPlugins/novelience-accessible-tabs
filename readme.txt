@@ -3,7 +3,7 @@ Tags: block, tabs, accessibility, gutenberg, a11y
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ server-rendered and indexable:
 * No imposed stylesheet or theme dependency.
 * Filters for tab data and final markup when a project needs custom behavior.
 
-Developed and maintained by Novelience
+Developed and maintained by Novelience.
 
 == Installation ==
 
@@ -43,6 +43,13 @@ appearance.
 Yes. Every panel is rendered on the server. JavaScript enhances the result with
 the tab interaction.
 
+= Is the editor available in French? =
+
+Yes. The plugin includes French translations for its block label, editor
+controls, new-block example text, and server-rendered accessibility label.
+The editor follows the user's WordPress locale; the public page follows the
+site locale. Text already saved in a post is never translated by the plugin.
+
 = What happens to tabs created with the earlier private plugin? =
 
 They continue to use `accessible-tabs/tabs` and retain the same saved content.
@@ -52,6 +59,10 @@ leaves block registration to the earlier one and shows an administrator notice;
 it does not register the block twice or delete content.
 
 == Changelog ==
+
+= 1.2.1 =
+* Added bundled French translations for block metadata, editor controls, and server-rendered accessibility labels.
+* New blocks inserted in a French editor start with localized example text; saved block content and the historical English default stay unchanged.
 
 = 1.2.0 =
 * Aligned the release version across the plugin header, block metadata, script assets, and WordPress.org stable tag.

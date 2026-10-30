@@ -2,7 +2,7 @@
 /**
  * Server-side block renderer.
  *
- * @author Khalid Sookia <khalid.sookia@iknsa.com>
+ * @author Novelience
  */
 
 defined('ABSPATH') || exit;

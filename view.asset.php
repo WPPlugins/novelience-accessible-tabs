@@ -3,7 +3,7 @@
  * Asset manifest of the public tabs script: required by WordPress up to 6.4 to
  * register a block view script.
  *
- * @author Khalid Sookia <khalid.sookia@iknsa.com>
+ * @author Novelience
  */
 
-return ['dependencies' => [], 'version' => '1.2.0'];
+return ['dependencies' => [], 'version' => '1.2.1'];
