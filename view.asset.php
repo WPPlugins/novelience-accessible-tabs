@@ -6,4 +6,4 @@
  * @author Khalid Sookia <khalid.sookia@iknsa.com>
  */
 
-return ['dependencies' => [], 'version' => '0.3.2'];
+return ['dependencies' => [], 'version' => '1.2.0'];

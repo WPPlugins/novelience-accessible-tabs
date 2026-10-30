@@ -3,7 +3,7 @@ Tags: block, tabs, accessibility, gutenberg, a11y
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 0.3.2
+Stable tag: 1.2.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ server-rendered and indexable:
 * No imposed stylesheet or theme dependency.
 * Filters for tab data and final markup when a project needs custom behavior.
 
-Developed and maintained by Khalid Sookia <khalid.sookia@iknsa.com>.
+Developed and maintained by Novelience
 
 == Installation ==
 
@@ -52,6 +52,10 @@ leaves block registration to the earlier one and shows an administrator notice;
 it does not register the block twice or delete content.
 
 == Changelog ==
+
+= 1.2.0 =
+* Aligned the release version across the plugin header, block metadata, script assets, and WordPress.org stable tag.
+* Kept the existing block name, saved attributes, public filters, and server-rendered content; no data migration is required.
 
 = 0.3.2 =
 * Branded the plugin and editor block as Novelience Accessible Tabs.

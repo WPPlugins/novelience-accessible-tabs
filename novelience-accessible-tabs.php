@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Novelience Accessible Tabs
  * Description: Adds keyboard-accessible tabs with server-side rendering and no theme dependency.
- * Version: 0.3.2
+ * Version: 1.2.0
  * Requires at least: 6.3
  * Requires PHP: 8.2
  * Author: Khalid Sookia
