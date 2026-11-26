@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Novelience Accessible Tabs 1.2.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/novelience-accessible-tabs\n"
+"Last-Translator: Novelience\n"
+"Language-Team: Novelience\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-26T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: novelience-accessible-tabs\n"
+
+#. Plugin Name of the plugin
+#: accessible-tabs-block.php
+#: index.js
+msgid "Novelience Accessible Tabs"
+msgstr ""
+
+#. Description of the plugin
+#: accessible-tabs-block.php
+msgid "Adds keyboard-accessible tabs with server-side rendering and no theme dependency."
+msgstr ""
+
+#. Author of the plugin
+#: accessible-tabs-block.php
+msgid "Novelience"
+msgstr ""
+
+#. Author URI of the plugin
+#: accessible-tabs-block.php
+msgid "https://novelience.com/"
+msgstr ""
+
+#: accessible-tabs-block.php
+msgid "Groups headings and content in keyboard-accessible tabs."
+msgstr ""
+
+#: accessible-tabs-block.php
+msgid "Deactivate the earlier Accessible Tabs Block copy before using Novelience Accessible Tabs. Existing content is kept."
+msgstr ""
+
+#: accessible-tabs-block.php
+msgid "Other Novelience modules"
+msgstr ""
+
+#: accessible-tabs-block.php
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: render.php
+msgid "Sections"
+msgstr ""
+
+#. translators: %d: position of the tab in the group.
+#: index.js
+#, js-format
+msgid "Tab %d"
+msgstr ""
+
+#: index.js
+msgid "Title"
+msgstr ""
+
+#: index.js
+msgid "Content"
+msgstr ""
+
+#: index.js
+msgid "Remove tab"
+msgstr ""
+
+#: index.js
+msgid "Add tab"
+msgstr ""
+
+#: index.js
+msgid "First tab"
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "Novelience Accessible Tabs"
+msgstr ""
+
+#: block.json
+msgctxt "block description"
+msgid "Groups headings and content in keyboard-accessible tabs."
+msgstr ""

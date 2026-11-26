@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Novelience Accessible Tabs
  * Description: Adds keyboard-accessible tabs with server-side rendering and no theme dependency.
- * Version: 1.2.1
+ * Version: 1.2.2
  * Requires at least: 6.3
  * Requires PHP: 8.2
  * Author: Novelience
@@ -24,17 +24,46 @@ use WP_Block_Type_Registry;
 
 defined('ABSPATH') || exit;
 
-/** Registers the bundled translations before block metadata is loaded. */
-function register_textdomain(): void
+/**
+ * Register the bundled catalogs only where Core cannot discover Domain Path.
+ *
+ * WordPress 6.3–6.7 do not register this header during plugin bootstrap. Network activation also misses it before WordPress 7.2. Registration only supplies a path; Core's JIT loader reads the catalog when a translated string is needed.
+ */
+function register_compatibility_translation_path(): void
 {
-    load_plugin_textdomain(
-        'novelience-accessible-tabs',
-        false,
-        dirname(plugin_basename(__FILE__)) . '/languages'
-    );
+    global $wp_version, $wp_textdomain_registry;
+
+    if (version_compare((string) $wp_version, '6.8', '>=')) {
+        if (!is_multisite() || version_compare((string) $wp_version, '7.2', '>=')) {
+            return;
+        }
+
+        $networkPlugins = get_site_option('active_sitewide_plugins', []);
+        if (!is_array($networkPlugins) || !isset($networkPlugins[plugin_basename(__FILE__)])) {
+            return;
+        }
+    }
+
+    if (!$wp_textdomain_registry instanceof \WP_Textdomain_Registry) {
+        return;
+    }
+
+    $wp_textdomain_registry->set_custom_path('novelience-accessible-tabs', __DIR__ . '/languages');
+
+    // In WordPress 6.3, the last matching registry path can win. Pin each locale that has a WordPress.org language pack to that pack, so the bundled catalogs only serve the other locales.
+    $packs = glob(WP_LANG_DIR . '/plugins/novelience-accessible-tabs-*.mo') ?: [];
+    if (version_compare((string) $wp_version, '6.5', '>=')) {
+        $packs = array_merge($packs, glob(WP_LANG_DIR . '/plugins/novelience-accessible-tabs-*.l10n.php') ?: []);
+    }
+    foreach ($packs as $pack) {
+        $locale = preg_replace('/^novelience-accessible-tabs-|\.(?:mo|l10n\.php)$/', '', basename($pack));
+        if (is_string($locale) && preg_match('/^[a-z]{2,3}(?:_[A-Za-z0-9]+)*$/', $locale) === 1) {
+            $wp_textdomain_registry->set('novelience-accessible-tabs', $locale, WP_LANG_DIR . '/plugins/');
+        }
+    }
 }
 
-add_action('init', __NAMESPACE__ . '\\register_textdomain', 0);
+register_compatibility_translation_path();
 
 /**
  * Registers the block and its translated editor strings.
@@ -67,3 +96,16 @@ add_action('admin_notices', static function (): void {
         ) . '</p></div>';
     }
 });
+
+// A single link to the other Novelience modules, on the row of this plugin in the Plugins screen only.
+add_filter('plugin_row_meta', static function (array $links, string $file): array {
+    if ($file === plugin_basename(__FILE__)) {
+        $links[] = sprintf(
+            '<a href="%1$s" target="_blank" rel="noopener">%2$s<span class="screen-reader-text"> %3$s</span></a>',
+            esc_url(strpos(determine_locale(), 'fr') === 0 ? 'https://novelience.com/produits/' : 'https://novelience.com/en/produits/'),
+            esc_html__('Other Novelience modules', 'novelience-accessible-tabs'),
+            esc_html__('(opens in a new tab)', 'novelience-accessible-tabs')
+        );
+    }
+    return $links;
+}, 10, 2);

@@ -3,7 +3,7 @@ Tags: block, tabs, accessibility, gutenberg, a11y
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -59,6 +59,11 @@ leaves block registration to the earlier one and shows an administrator notice;
 it does not register the block twice or delete content.
 
 == Changelog ==
+
+= 1.2.2 =
+* Added German (de_DE), Spanish (es_ES) and Italian (it_IT) translations of every message of the plugin, next to the existing French one.
+* Added a link to the other Novelience modules on the row of this plugin in the Plugins screen.
+* Replaced the `load_plugin_textdomain()` call with the registration of the bundled catalog path, only on WordPress versions that do not read Domain Path themselves; Core still loads translations on demand and a WordPress.org language pack keeps priority for its own locale.
 
 = 1.2.1 =
 * Added bundled French translations for block metadata, editor controls, and server-rendered accessibility labels.
