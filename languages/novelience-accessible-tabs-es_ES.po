@@ -1,14 +1,14 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Novelience Accessible Tabs 1.2.2\n"
+"Project-Id-Version: Novelience Accessible Tabs 1.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/novelience-accessible-tabs\n"
 "Last-Translator: Novelience\n"
 "Language-Team: Novelience\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26T00:00:00+00:00\n"
-"PO-Revision-Date: 2026-11-26T00:00:00+00:00\n"
+"POT-Creation-Date: 2026-11-29T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-11-29T00:00:00+00:00\n"
 "Language: es_ES\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: novelience-accessible-tabs\n"
@@ -21,8 +21,8 @@ msgstr "Novelience Accessible Tabs"
 
 #. Description of the plugin
 #: accessible-tabs-block.php
-msgid "Adds keyboard-accessible tabs with server-side rendering and no theme dependency."
-msgstr "Añade pestañas accesibles con el teclado, generadas en el servidor y sin depender del tema."
+msgid "Adds the Novelience Accessible Tabs block to the editor (Design category): keyboard-accessible tabs rendered on the server, with a light look that follows your theme."
+msgstr "Añade al editor el bloque Novelience Accessible Tabs (categoría Diseño): pestañas accesibles con el teclado, generadas en el servidor, con un aspecto ligero que sigue tu tema."
 
 #. Author of the plugin
 #: accessible-tabs-block.php
@@ -89,3 +89,19 @@ msgstr "Novelience Accessible Tabs"
 msgctxt "block description"
 msgid "Groups headings and content in keyboard-accessible tabs."
 msgstr "Agrupa títulos y contenidos en pestañas accesibles con el teclado."
+
+#: accessible-tabs-block.php
+msgid "Add tabs to a new page"
+msgstr "Añadir pestañas a una página nueva"
+
+#: index.js
+msgid "Choose the tab to edit"
+msgstr "Elige la pestaña que quieres editar"
+
+#: index.js
+msgid "A tab without a title is not shown on the page."
+msgstr "Una pestaña sin título no se muestra en la página."
+
+#: index.js
+msgid "Separate paragraphs with an empty line. Simple HTML such as links is kept."
+msgstr "Separa los párrafos con una línea vacía. Se conserva el HTML sencillo, como los enlaces."

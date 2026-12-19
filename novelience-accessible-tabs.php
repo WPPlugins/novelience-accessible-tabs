@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Novelience Accessible Tabs
- * Description: Adds keyboard-accessible tabs with server-side rendering and no theme dependency.
- * Version: 1.2.2
+ * Description: Adds the Novelience Accessible Tabs block to the editor (Design category): keyboard-accessible tabs rendered on the server, with a light look that follows your theme.
+ * Version: 1.2.4
  * Requires at least: 6.3
  * Requires PHP: 8.2
  * Author: Novelience
@@ -95,6 +95,18 @@ add_action('admin_notices', static function (): void {
             'novelience-accessible-tabs'
         ) . '</p></div>';
     }
+});
+
+// The row of this plugin in the Plugins screen leads to where the block is used: a new page in the editor.
+add_filter('plugin_action_links_' . plugin_basename(__FILE__), static function (array $links): array {
+    if (current_user_can('edit_pages')) {
+        $links[] = sprintf(
+            '<a href="%1$s">%2$s</a>',
+            esc_url(admin_url('post-new.php?post_type=page')),
+            esc_html__('Add tabs to a new page', 'novelience-accessible-tabs')
+        );
+    }
+    return $links;
 });
 
 // A single link to the other Novelience modules, on the row of this plugin in the Plugins screen only.

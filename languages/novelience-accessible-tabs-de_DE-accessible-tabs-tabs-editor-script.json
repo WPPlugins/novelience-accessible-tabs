@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2026-11-26 00:00+0000",
+    "translation-revision-date": "2026-11-29 00:00+0000",
     "generator": "Novelience",
     "source": "index.js",
     "domain": "messages",
@@ -30,6 +30,15 @@
             ],
             "First tab": [
                 "Erster Tab"
+            ],
+            "Choose the tab to edit": [
+                "Tab zum Bearbeiten auswählen"
+            ],
+            "A tab without a title is not shown on the page.": [
+                "Ein Tab ohne Titel wird auf der Seite nicht angezeigt."
+            ],
+            "Separate paragraphs with an empty line. Simple HTML such as links is kept.": [
+                "Trenne Absätze durch eine Leerzeile. Einfaches HTML wie Links bleibt erhalten."
             ]
         }
     }

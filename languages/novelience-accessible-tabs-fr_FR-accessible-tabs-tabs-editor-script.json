@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2026-11-26 00:00+0000",
+    "translation-revision-date": "2026-11-29 00:00+0000",
     "generator": "Novelience",
     "source": "index.js",
     "domain": "messages",
@@ -30,6 +30,15 @@
             ],
             "First tab": [
                 "Premier onglet"
+            ],
+            "Choose the tab to edit": [
+                "Choisir l’onglet à modifier"
+            ],
+            "A tab without a title is not shown on the page.": [
+                "Un onglet sans titre n’est pas affiché sur la page."
+            ],
+            "Separate paragraphs with an empty line. Simple HTML such as links is kept.": [
+                "Séparez les paragraphes par une ligne vide. Le HTML simple, comme les liens, est conservé."
             ]
         }
     }

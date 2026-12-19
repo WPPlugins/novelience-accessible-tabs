@@ -6,4 +6,4 @@
  * @author Novelience
  */
 
-return ['dependencies' => [], 'version' => '1.2.1'];
+return ['dependencies' => [], 'version' => '1.2.4'];

@@ -1,0 +1,54 @@
+/* Novelience Accessible Tabs: editor layout (tab strip, then the fields of the chosen tab). */
+.novelience-tabs-editor {
+	padding: 0;
+}
+
+.novelience-tabs-editor__strip {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 0 0.25rem;
+	margin: 0 0 1rem;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.45);
+}
+
+.novelience-tabs-editor__tab {
+	appearance: none;
+	min-height: 40px;
+	margin: 0 0 -1px;
+	padding: 0.5em 0.9em;
+	border: 0;
+	border-bottom: 3px solid transparent;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	line-height: 1.3;
+	cursor: pointer;
+}
+
+.novelience-tabs-editor__tab[aria-pressed="true"] {
+	border-bottom-color: currentColor;
+	font-weight: 600;
+}
+
+.novelience-tabs-editor__tab.is-untitled {
+	font-style: italic;
+}
+
+.novelience-tabs-editor__tab:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #3858e9);
+	outline-offset: 2px;
+}
+
+.novelience-tabs-editor__add.components-button {
+	margin: 0 0 0.35rem 0.5rem;
+}
+
+.novelience-tabs-editor__panel {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	font-size: 13px;
+}
+
+.novelience-tabs-editor__panel .components-base-control {
+	margin-bottom: 1rem;
+}

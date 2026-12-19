@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2026-11-26 00:00+0000",
+    "translation-revision-date": "2026-11-29 00:00+0000",
     "generator": "Novelience",
     "source": "index.js",
     "domain": "messages",
@@ -30,6 +30,15 @@
             ],
             "First tab": [
                 "Primera pestaña"
+            ],
+            "Choose the tab to edit": [
+                "Elige la pestaña que quieres editar"
+            ],
+            "A tab without a title is not shown on the page.": [
+                "Una pestaña sin título no se muestra en la página."
+            ],
+            "Separate paragraphs with an empty line. Simple HTML such as links is kept.": [
+                "Separa los párrafos con una línea vacía. Se conserva el HTML sencillo, como los enlaces."
             ]
         }
     }

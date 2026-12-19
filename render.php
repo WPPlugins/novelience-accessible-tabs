@@ -29,7 +29,7 @@ ob_start();
         <?php endforeach; ?>
     </div>
     <?php foreach ($tabs as $accessible_tabs_index => $tab) : ?>
-        <div id="<?php echo esc_attr($accessible_tabs_uid . '-panel-' . $accessible_tabs_index); ?>" role="tabpanel" aria-labelledby="<?php echo esc_attr($accessible_tabs_uid . '-tab-' . $accessible_tabs_index); ?>"><?php echo wp_kses_post(wpautop((string) ($tab['content'] ?? ''))); ?></div>
+        <div id="<?php echo esc_attr($accessible_tabs_uid . '-panel-' . $accessible_tabs_index); ?>" role="tabpanel" tabindex="0" aria-labelledby="<?php echo esc_attr($accessible_tabs_uid . '-tab-' . $accessible_tabs_index); ?>"><?php echo wp_kses_post(wpautop((string) ($tab['content'] ?? ''))); ?></div>
     <?php endforeach; ?>
 </div>
 <?php

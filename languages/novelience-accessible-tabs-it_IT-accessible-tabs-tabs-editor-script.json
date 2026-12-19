@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2026-11-26 00:00+0000",
+    "translation-revision-date": "2026-11-29 00:00+0000",
     "generator": "Novelience",
     "source": "index.js",
     "domain": "messages",
@@ -30,6 +30,15 @@
             ],
             "First tab": [
                 "Prima scheda"
+            ],
+            "Choose the tab to edit": [
+                "Scegli la scheda da modificare"
+            ],
+            "A tab without a title is not shown on the page.": [
+                "Una scheda senza titolo non viene mostrata nella pagina."
+            ],
+            "Separate paragraphs with an empty line. Simple HTML such as links is kept.": [
+                "Separa i paragrafi con una riga vuota. L’HTML semplice, come i link, viene mantenuto."
             ]
         }
     }
